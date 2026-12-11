@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><title>Ratish AI Video</title>
+<style>body{background:#111;color:#fff;text-align:center;font-family:Arial;padding:20px}textarea{width:95%;height:110px;border-radius:12px;padding:12px}button{background:#ff2d55;color:#fff;border:none;padding:15px 30px;border-radius:12px;font-size:18px;margin:8px}video{width:95%;margin-top:15px;border-radius:12px}</style>
+</head><body>
+<h1>🎬 Ratish AI Video Maker</h1>
+<p>Prompt likho - Video banao!</p>
+<textarea id="p" placeholder="Ex: Young man checking fake CBI ID card, jewellery showroom, 1980s Mumbai..."></textarea><br>
+<button onclick="go()">Generate Video</button>
+<p id="s"></p>
+<video id="v" controls></video><br>
+<button onclick="window.open('https://klingai.com','_blank')">Kling se Banao</button>
+<button onclick="window.open('https://openart.ai/home','_blank')">OpenArt se Banao</button>
+<script>function go(){let t=document.getElementById('p').value;document.getElementById('s').innerText="Prompt Copy ho gaya! Neeche wale Button se Kling/OpenArt kholo aur Paste karo: "+t;}</script>
+</body></html>
